@@ -1,8 +1,6 @@
 > Author: huzi(moustache)<br>
-> Date: 18-7-26 21:27
+> Date: 2018年7月29日 星期日 下午5:03
 
-## 文档
+## 项目介绍：
 
- - 如何运行项目：https://github.com/bilibiliChangKai/CocosCreatorInspector/blob/master/doc/%E5%A6%82%E4%BD%95%E8%BF%90%E8%A1%8C%E9%A1%B9%E7%9B%AE.md
- - 项目功能演示：https://github.com/bilibiliChangKai/CocosCreatorInspector/blob/master/doc/%E9%A1%B9%E7%9B%AE%E5%8A%9F%E8%83%BD%E6%BC%94%E7%A4%BA.md
- - 项目工作原理：https://github.com/bilibiliChangKai/CocosCreatorInspector/blob/master/doc/%E9%A1%B9%E7%9B%AE%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86.md
+由于cocoscreator运行时，没有像unity3d一样有动态显示框（inspector），动态调试很不方便。因此，本项目通过chrome插件的形式，实现了inspector类似的功能。这样可以在游戏运行时，进行动态调试。
